@@ -17,8 +17,8 @@ Si on a un problème à isoler une fonction pour la tester, on demande
 
 ## Nommer les tests 
 > Ce qui est utile, c’est un test qui ne passe pas, et quand il ne passe pas on veut savoir directement ce qui ne passe pas
-- Le nom du test doit permettre de savoir ce qu’on teste
-- un non-dev doit être capable de lire et comprendre le rapport
+- Le nom du test doit permettre de savoir ce qu’on teste  
+- un non-dev doit être capable de lire et comprendre le rapport  
 
 Par exemple, pour la force d’un mot de passe :
 Bad : `should_respect_regex`
@@ -42,5 +42,6 @@ Tous les tests du pass Culture respecte ce formalisme :
 :no_entry_sign: et non :  
 `export default compose(...) (Search)`
 
+---
 [[Bonnes Pratiques|home-good-practice]]
 [[Home|home]]

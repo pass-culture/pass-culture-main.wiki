@@ -7,13 +7,13 @@ Bienvenue sur le wiki du pass Culture !
 
 
 <a name="#script"/>
-## Scripts
-[[Home|home-script]]
+## Scripts  
+[[Tous les scipts|home-script]]
 
 <a name="#request"/>
-## Requêtes
-[[Home|home-request]]
+## Requêtes  
+[[Toutes les requêtes |home-request]]
 
 <a name="#goodpractices"/>
-## Bonnes Pratiques
-[[Home|home-good-practice]]
+## Bonnes Pratiques  
+[[Toutes les bonnes pratiques|home-good-practice]]

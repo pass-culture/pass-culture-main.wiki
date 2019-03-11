@@ -33,30 +33,32 @@ Nous allons travailler à travers 3 phases : le cadrage des sujets (les étapes 
 
 3 éléments principaux :
 
-    1 : la liste des tickets que vous avez créé ainsi que leur état d'avancement et l'itération dans lequel ils sont planifiés. Vous pouvez cliquer sur le numéro du ticket pour accéder aux détails.
-    2 : la liste des tickets qui vous sont affectés, soit vous êtes entrain de travailler dessus, soit quelqu'un vous l'a affecté pour demander votre aide. Dans ce dernier cas, vous aurez reçu une notification par email.
-    3 : C'est par là que vous pouvez créer de nouveaux tickets, voir ci-dessous
+1 : la liste des tickets que vous avez créé ainsi que leur état d'avancement et l'itération dans lequel ils sont planifiés. Vous pouvez cliquer sur le numéro du ticket pour accéder aux détails.
+2 : la liste des tickets qui vous sont affectés, soit vous êtes entrain de travailler dessus, soit quelqu'un vous l'a affecté pour demander votre aide. Dans ce dernier cas, vous aurez reçu une notification par email.
+3 : C'est par là que vous pouvez créer de nouveaux tickets, voir ci-dessous
 
 ## Création de ticket
 
 
 Voici la liste des champs à renseigner :
 
-    Issue Type : C'est le type de ticket que vous voulez créé. Dans un premier temps ce sera surtout des bugs et des idées.
-       	- Tech Task : Ce sont les tâches techniques, elles n'apportent pas de valeur fonctionnelle immédiates mais elles sont indispensable au bon fonctionnement de l'application
-        - Story : Les user story, ce sont les tickets fonctionnels, ceux qui apportent de la valeur métier, le gros de nos tickets donc.
-        - Bug : Ca parle de soit même, les comportements anormales des applications
-        Epic : Ce sont des grosses fonctionnalités que nous découpons ensuite en user story, cela nous permet de suivre l'avancement des fonctionnalités complexes (exemples : la - recherche, la page compta ...) J'ai prévu de les présenter à terme sous la forme de road map
-        Idée : Histoire que toutes vos bonnes idées pour le futur de notre produit ne se perde pas j'ai créé ce type de ticket, si vous avez une idée, même vague, même lointaine, - n'hésitez pas à l'y enregistrer ! Nous passerons en revue ces tickets régulièrement (modalité encore à imaginer)
-        - OPS Task : Ce sont les tâches d'infrastructure
-        - Design Task : Ce sont des tâches réalisés par Ion qui concernent le design et l'UX de l'application, ce sont généralement des travaux assez en amont dont nous discutons ensemble avant de passer à la réalisation
-    Summary : Le titre du ticket, tout simplement
-    Description : Pour les bugs, merci de toujours renseigner a minima ces informations pour nous aider à mieux traiter les problèmes :
-        - Environnement concerné (Prod, Intégration ...)
-        - Description du comportement problématique constaté 
-        - Capture d'écran si cela vous semble pertinent pour bien comprendre le problème
-        - Conditions de reproduction (quelles donnée utilisées, quels actions réalisés pour reproduire le cas etc...)
-        - Comportement attendu : pour bien comprendre la correction demandée
+Issue Type : C'est le type de ticket que vous voulez créé. Dans un premier temps ce sera surtout des bugs et des idées.
+- Tech Task : Ce sont les tâches techniques, elles n'apportent pas de valeur fonctionnelle immédiates mais elles sont indispensable au bon fonctionnement de l'application
+- Story : Les user story, ce sont les tickets fonctionnels, ceux qui apportent de la valeur métier, le gros de nos tickets donc.
+- Bug : Ca parle de soit même, les comportements anormales des applications
+- Epic : Ce sont des grosses fonctionnalités que nous découpons ensuite en user story, cela nous permet de suivre l'avancement des fonctionnalités complexes (exemples : la - recherche, la page compta ...) J'ai prévu de les présenter à terme sous la forme de road map
+- Idée : Histoire que toutes vos bonnes idées pour le futur de notre produit ne se perde pas j'ai créé ce type de ticket, si vous avez une idée, même vague, même lointaine, - n'hésitez pas à l'y enregistrer ! Nous passerons en revue ces tickets régulièrement (modalité encore à imaginer)
+- OPS Task : Ce sont les tâches d'infrastructure
+- Design Task : Ce sont des tâches réalisés par Ion qui concernent le design et l'UX de l'application, ce sont généralement des travaux assez en amont dont nous discutons ensemble avant de passer à la réalisation
+
+Summary : Le titre du ticket, tout simplement
+
+Description : Pour les bugs, merci de toujours renseigner a minima ces informations pour nous aider à mieux traiter les problèmes :
+- Environnement concerné (Prod, Intégration ...)
+- Description du comportement problématique constaté 
+- Capture d'écran si cela vous semble pertinent pour bien comprendre le problème
+- Conditions de reproduction (quelles donnée utilisées, quels actions réalisés pour reproduire le cas etc...)
+- Comportement attendu : pour bien comprendre la correction demandée
 
 ---
 [[Bonnes Pratiques|home-good-practice]]

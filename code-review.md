@@ -37,7 +37,7 @@ Faire les ajustements nécessaires dans certains cas
 Ex : Si migrations, ne pas oublier le fichier de modèle sur Alembic
 
 
-## La checkliste de la code review :
+## La checklist de la code review :
 
 A chaque fois que vous faites une code review (ou que vous allez en soumettre une) vous devriez vérifier ces points :
 
@@ -53,9 +53,11 @@ A chaque fois que vous faites une code review (ou que vous allez en soumettre un
 
 > S'il y a des commentaires du genre `# TODO : code something new...` ?
 Il faut les transformer en ticket !
+
 > Il y a une longueur maximale ?
 En théorie non, mais à partir de 3 jours de devs sur le même ticket, il est sans doute opportun de le séparer en plusieurs sous-tickets
 
 
+---
 [[Bonnes Pratiques|home-good-practice]]
 [[Home|home]]

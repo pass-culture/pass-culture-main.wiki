@@ -9,7 +9,8 @@ Ecrire des commentaires de type `#Todo` ou  `#Fixme`  leur place est dans le bac
 
 ## Exceptions :
 
-Dans les test, 
+Dans les test :
+ 
 ``` python
 #given
 #when
