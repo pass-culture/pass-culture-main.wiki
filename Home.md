@@ -6,14 +6,17 @@ Bienvenue sur le wiki du pass Culture !
 [Bonnes Pratiques](#goodpractices)
 
 
-<a name="#script"/>
+
 ## Scripts  
+<a name="#script"/>
 [[Tous les scipts|home-script]]
 
-<a name="#request"/>
+
 ## Requêtes  
+<a name="#request"/>
 [[Toutes les requêtes |home-request]]
 
-<a name="#goodpractices"/>
+
 ## Bonnes Pratiques  
+<a name="#goodpractices"/>
 [[Toutes les bonnes pratiques|home-good-practice]]
