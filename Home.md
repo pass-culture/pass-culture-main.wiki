@@ -5,8 +5,6 @@ Bienvenue sur le wiki du pass Culture !
 [Requêtes](#request)   
 [Bonnes Pratiques](#goodpractices)   
 
-
-
 ## Ecosystème pass Culture  
 <a name="#setup"/>
 [[Tous les setup|home-pc]]   
@@ -15,16 +13,13 @@ Bienvenue sur le wiki du pass Culture !
 [[pass Culture pro|]]   
 [[pass Culture |]]   
 
-
 ## Scripts  
 <a name="#script"/>
 [[Tous les scipts|home-script]]
 
-
 ## Requêtes  
 <a name="#request"/>
 [[Toutes les requêtes |home-request]]
-
 
 ## Bonnes Pratiques  
 <a name="#goodpractices"/>   
