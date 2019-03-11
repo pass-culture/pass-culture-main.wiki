@@ -20,8 +20,8 @@ Si on a un problème à isoler une fonction pour la tester, on demande
 - Le nom du test doit permettre de savoir ce qu’on teste  
 - un non-dev doit être capable de lire et comprendre le rapport  
 
-Par exemple, pour la force d’un mot de passe :
-Bad : `should_respect_regex`
+Par exemple, pour la force d’un mot de passe :  
+Bad : `should_respect_regex`  
 Good: `should_contain_capital_letter`
 
 
@@ -35,7 +35,9 @@ Tous les tests du pass Culture respecte ce formalisme :
 
 
 ## Test des fichiers composés
- EX `Search.js`
+
+
+Ex pour `Search.js`  
 :heavy_check_mark: Faire :
 `Export classSearch extends Component{ }`
 
