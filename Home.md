@@ -17,6 +17,9 @@ Bienvenue sur le wiki du pass Culture !
 
 
 [[Tous les scipts|home-script]]  
+[[PC|script-pc]]  
+[[La sandbox|sandbox]]  
+
 
 ## Requêtes  
 
@@ -26,8 +29,8 @@ Bienvenue sur le wiki du pass Culture !
 ## Bonnes Pratiques  
 
 [[Toutes les bonnes pratiques|home-good-practice]]   
-[[Code Review|code-review.md]]   
-[[Les tests|test.md]]   
-[[Nommer les choses ?|name-thing.md]]   
-[[Commentaires|comments.md]]   
-[[Jira|jira.md]]   
+[[Code Review|code-review]]   
+[[Les tests|test]]   
+[[Nommer les choses ?|name-thing]]   
+[[Commentaires|comments]]   
+[[Jira|jira]]   
