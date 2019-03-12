@@ -2,10 +2,10 @@
 
 Nous allons fonctionner sur des cycles (itérations) de développement d'**une semaine** organisés comme suit :
 
-> Les itérations démarrent le vendredi matin et se termine le jeudi soir suivant chaque semaines.
-> Tous les jeudis matin une version de l'application (tout le travail réalisé durant l'itération) est déployé sur l'environnement de Staging
-> Cette version sera testée durant 2 jours (jeudi et vendredi) Nicolas pour détecter d'éventuels régressions
-> Chaque **Lundi matin**, nous déployons cette version sur la **plateforme de Production** (la fameuse **MEP** : **M**ise **E**n **P**roduction)
+> Les itérations démarrent le vendredi matin et se termine le jeudi soir suivant chaque semaine.  
+> Tous les jeudis matin une version de l'application (tout le travail réalisé durant l'itération) est déployé sur l'environnement de Staging  
+> Cette version sera testée durant 2 jours (jeudi et vendredi) par Nicolas pour détecter d'éventuels régressions
+> Chaque **Lundi matin**, nous déployons cette version sur la **plateforme de Production** (la fameuse **MEP** : **M**ise **E**n **P**roduction)  
 
 L'objectif est d'avoir une cadence de production régulière et de pouvoir donner de la visibilité sur la suite des travaux et leur planification. Dans l'agenda **PC - Team**  ont été ajoutées les dates des itérations ainsi que les dates de mise en production.
 
@@ -49,9 +49,9 @@ Voici l'écran sur lequel vous allez arrivé en vous connectant, votre Dashboard
 
 3 éléments principaux :
 
-**1** : la liste des tickets que vous avez créé ainsi que leur état d'avancement et l'itération dans lequel ils sont planifiés. Vous pouvez cliquer sur le numéro du ticket pour accéder aux détails.
-**2** : la liste des tickets qui vous sont affectés, soit vous êtes entrain de travailler dessus, soit quelqu'un vous l'a affecté pour demander votre aide. Dans ce dernier cas, vous aurez reçu une notification par email.
-**3** : C'est par là que vous pouvez créer de nouveaux tickets, voir ci-dessous
+**1** : la liste des tickets que vous avez créé ainsi que leur état d'avancement et l'itération dans lequel ils sont planifiés. Vous pouvez cliquer sur le numéro du ticket pour accéder aux détails.   
+**2** : la liste des tickets qui vous sont affectés, soit vous êtes entrain de travailler dessus, soit quelqu'un vous l'a affecté pour demander votre aide. Dans ce dernier cas, vous aurez reçu une notification par email.   
+**3** : C'est par là que vous pouvez créer de nouveaux tickets, voir ci-dessous   
 
 ## 4- Création de ticket
 
