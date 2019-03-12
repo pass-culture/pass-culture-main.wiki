@@ -23,12 +23,12 @@ Exemple (Python)
 
 ### c'est quoi ?
 
-Le camelCase et le snake-case sont deux conventions de nommage en informatique : un ensemble de règles pour écrire des noms de variables de fonctions, ou de quoi que ce soit.
+Le camelCase et le snake_case sont deux conventions de nommage en informatique : un ensemble de règles pour écrire des noms de variables de fonctions, ou de quoi que ce soit.
 
-calmelCase : le premier nom en minuscule, tous ceux qui suivent avec une majuscule
-`commeCelaOnEcritDesChosesEnCamelCase`
-snake_case : les noms sont séparés par un _ (underscore)
-kebab-case : les noms sont séparés par un trait d'union (tiret du 6 sur PC, touche spécifique à gauche du backspace sur Mac)
+* calmelCase : le premier nom en minuscule, tous ceux qui suivent avec une majuscule
+`commeCelaOnEcritDesChosesEnCamelCase`  
+* snake_case : les noms sont séparés par un _ (underscore)  
+* kebab-case : les noms sont séparés par un trait d'union (tiret du 6 sur PC, touche spécifique à gauche du backspace sur Mac)
 
 ### sur le pass Culture ?
 
@@ -47,8 +47,8 @@ Python, le reste
 ## Nom des tests
 
 Ce qui est utile, c’est un test qui ne passe pas, et quand il ne passe pas on veut savoir directement ce qui passe pas : son nom doit être clair !
-    > Le nom du test doit permettre de savoir ce qu’on teste
-    > un non-dev doit être capable de lire et comprendre le rapport
+* Le nom du test doit permettre de savoir ce qu’on teste
+* Un non-dev doit être capable de lire et comprendre le rapport
 
 Par exemple, pour la force d’un mot de passe :
 Bad : `should_respect_regex`
