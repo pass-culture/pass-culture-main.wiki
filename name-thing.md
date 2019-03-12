@@ -27,8 +27,8 @@ Le camelCase et le snake-case sont deux conventions de nommage en informatique :
 
 calmelCase : le premier nom en minuscule, tous ceux qui suivent avec une majuscule
 `commeCelaOnEcritDesChosesEnCamelCase`
-snake_case : les noms sont spéarés par un _
-kebab-case : les noms transpercés par un tiret du 6
+snake_case : les noms sont séparés par un _ (underscore)
+kebab-case : les noms sont séparés par un trait d'union (tiret du 6 sur PC, touche spécifique à gauche du backspace sur Mac)
 
 ### sur le pass Culture ?
 
