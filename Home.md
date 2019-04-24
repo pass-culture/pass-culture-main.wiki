@@ -36,4 +36,4 @@ Bienvenue sur le wiki du pass Culture !
 [[Jira|jira]]   
 
 ## Setup
-[[Votre environnement de dév.|setup]]
+[[Votre environnement de dév.|Setup de votre poste de dév.]]
