@@ -1,6 +1,6 @@
 # Informations techniques
-## Projets
-### Github - beta.gouv.fr ([lien](https://github.com/betagouv/pass-culture-main))
+### Projets
+#### Github - beta.gouv.fr ([lien](https://github.com/betagouv/pass-culture-main))
   - le projet est découpé en plusieurs submodules. Les principaux sont : api, webapp, pro
   - demander à être ajouté à la team Pass Culture dans l'organisation beta.gouv.fr
   - activer l'authentification double facteur
