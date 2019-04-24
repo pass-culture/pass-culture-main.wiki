@@ -3,7 +3,8 @@
 - NVM (Node Version Manager) ([lien](https://github.com/creationix/nvm)): `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash`
 - Node : `nvm install 8.15.1`
 - Yarn ([lien](https://yarnpkg.com/lang/fr/docs/install/#mac-stable)) : `brew install yarn --without-node
-` 
+`
+- GPG [GPG suite](https://gpgtools.org/) 
 
 ## Installer les CLI suivantes : 
 - Netlify : `npm install -g netlify-cli@1.2.3`
