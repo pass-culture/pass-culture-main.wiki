@@ -34,3 +34,6 @@ Bienvenue sur le wiki du pass Culture !
 [[Nommer les choses ?|name-thing]]   
 [[Commentaires|comments]]   
 [[Jira|jira]]   
+
+## Setup
+[[Votre environnement de dév.|setup]]
