@@ -72,6 +72,10 @@ Les actions suivantes sont requises afin de faire fonctionner l'API
 - demander à être ajouté à l'ensemble des projets hébergés (dev=testing, staging, integration, demo, prod)
 - activer l'authentification double facteur
 - ajouter sa clé SSH (importer via Github). Attention, Scalingo prend id_rsa par défaut
+  - ajouter votre clé ssh afin de pouvoir effectuer les opérations sur scalingo depuis votre terminal :
+  `scalingo keys-add [KEY_NAME] [PUBLIC_KEY]`
+  - Si vous souhaitez créer une nouvelle clé :
+  `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
 ### Librairies
 #### Npmjs ([lien](https://www.npmjs.com/))
