@@ -37,3 +37,6 @@ Bienvenue sur le wiki du pass Culture !
 
 ## Setup
 [[Votre environnement de dév.|Setup de votre poste de dév.]]
+
+## Onboarding
+[[Guide nouvel arrivant|Onboarding]]
