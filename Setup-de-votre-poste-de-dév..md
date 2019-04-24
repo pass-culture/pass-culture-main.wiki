@@ -4,6 +4,8 @@
   - demander à être ajouté à la team Pass Culture dans l'organisation beta.gouv.fr
   - activer l'authentification double facteur
 
+***
+
 ## Intégration continue
 ### Circle CI ([lien](https://circleci.com/gh/betagouv))
   - c'est la plateforme faisant office d'UDD (usine de développement) de l'ensemble des projets
@@ -20,6 +22,8 @@
 - demander à être ajouté à l'ensemble des projets hébergés (dev=testing, staging, integration, demo, prod)
 - activer l'authentification double facteur
 - ajouter sa clé SSH (importer via Github). Attention, Scalingo prend id_rsa par défaut
+
+***
 
 ## Librairies
 ### Npmjs ([lien](https://www.npmjs.com/))
