@@ -8,6 +8,7 @@
 - l'application est disponible en version desktop/mobile
 
 ##### Jira ([lien](https://passculture.atlassian.net/secure/RapidBoard.jspa?rapidView=2&projectKey=PC))
+- c'est l'outil de management visuel privilégié pour le suivi des actions et la priorisation des chantiers
 - demander à être ajouté par NFO (Nicolas Fournier)
 - la légende relative aux types de tickets est :
   - rouge : BUG
@@ -28,8 +29,8 @@
 - Romain Delassus est l'owner de l'instance
 
 ##### InVision
+- c'est la plateforme d'hébergement des maquettes graphiques du projet
 - demander à NFO (Nicolas Fournier) pour être ajouté à l'instance
-- elle héberge les maquettes graphiques du projet
 
 ##### Informations utiles
 - Fin d'itération : les mercredis soirs -> un package est poussé en staging
