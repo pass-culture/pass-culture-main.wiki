@@ -11,21 +11,21 @@
 - Scalingo : `curl -O https://cli-dl.scalingo.io/install && bash install`
 
 ## Installer l'ensemble des projets 
-1.`git clone git@github.com:betagouv/pass-culture-main.git pass-culture`
-2. `cd pass-culture`
-3. `pc install`
+1.`git clone git@github.com:betagouv/pass-culture-main.git pass-culture`  
+2.`cd pass-culture`  
+3.`pc install`  
 
 ## Configurer son IDE (Intellij):
 - installer Python 3.6 (via marketplace)
 - monter un virtualenv ([lien](https://python-guide-pt-br.readthedocs.io/fr/latest/dev/virtualenvs.html)) -> afin d'avoir un environnement isolé et contextualisé pour les besoins de l'API
 - exécuter les commandes suivantes :
-`1. pip install virtualenv`
-`2. cd pass-culture-main/api`
-`3. virtualenv venv -p python3`
-`4. source venv/bin/activate`
-`5. pip install -r requirements.txt`
-`6. pc start-backend`
-`7. pc test-backend`
+`1. pip install virtualenv`  
+`2. cd pass-culture-main/api`  
+`3. virtualenv venv -p python3`  
+`4. source venv/bin/activate`  
+`5. pip install -r requirements.txt`  
+`6. pc start-backend`  
+`7. pc test-backend`  
 
 * Importer les projets dans Intellij (3 projets différents)
   1. Importer le projet pass-culture/api
