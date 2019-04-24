@@ -16,6 +16,12 @@
 3. `pc install`  
 
 ## Configurer son IDE (Intellij):
+### Importer les projets dans Intellij (3 projets différents)  
+1. Importer le projet pass-culture/api  
+2. Importer le projet pass-culture/webapp  
+3. Importer le projet pass-culture/pro
+
+Les actions suivantes sont requises afin de faire fonctionner l'API
 - installer Python 3.6 (via marketplace)
 - monter un virtualenv ([lien](https://python-guide-pt-br.readthedocs.io/fr/latest/dev/virtualenvs.html)) afin d'avoir un environnement isolé et contextualisé pour les besoins de l'API
 - exécuter les commandes suivantes :  
@@ -26,13 +32,8 @@
 `5. pip install -r requirements.txt`  
 `6. pc start-backend`  
 `7. pc test-backend`  
-
-* Importer les projets dans Intellij (3 projets différents)  
-1. Importer le projet pass-culture/api  
-      -> file/project structure
-      -> modifier l'interpreter pour pointer sur celui de virtualenv (api/venv/bin/pythonX.X)  
-2. Importer le projet pass-culture/webapp  
-3. Importer le projet pass-culture/pro
+- Pour le projet api, il faut modifier l'interpreter afin de pointer sur celui crée via virtualenv 
+      -> File/projet stucture et modifier le chemin vers **api/venv/bin/pythonX.X**   
 
 # Informations techniques
 ### Projets
