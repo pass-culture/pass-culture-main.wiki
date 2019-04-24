@@ -11,9 +11,9 @@
 - Scalingo : `curl -O https://cli-dl.scalingo.io/install && bash install`
 
 ## Installer l'ensemble des projets   
-1.`git clone git@github.com:betagouv/pass-culture-main.git pass-culture`  
-2.`cd pass-culture`  
-3.`pc install`  
+1. `git clone git@github.com:betagouv/pass-culture-main.git pass-culture`  
+2. `cd pass-culture`  
+3. `pc install`  
 
 ## Configurer son IDE (Intellij):
 - installer Python 3.6 (via marketplace)
