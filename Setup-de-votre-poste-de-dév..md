@@ -6,6 +6,7 @@
 
 ## CI/CD
 ### Circle CI ([lien](https://circleci.com/gh/betagouv))
+  - c'est la plateforme faisant office d'UDD (usine de développement) de l'ensemble des projets
   - créer un nouveau compte CircleCI via votre compte Github (les jobs seront synchronisés automatiquement)
 
 ### Netlify ([lien](https://app.netlify.com/))
