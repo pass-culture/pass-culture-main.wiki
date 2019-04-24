@@ -1,3 +1,14 @@
+# Setup de votre poste
+## Installer les librairies suivantes : 
+- NVM (Node Version Manager) ([lien](https://github.com/creationix/nvm)): `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash`
+- Node : `nvm install 8.15.1`
+- Yarn ([lien](https://yarnpkg.com/lang/fr/docs/install/#mac-stable)) : `brew install yarn --without-node
+` 
+
+## Installer les CLI suivantes : 
+- Netlify : `npm install -g netlify-cli@1.2.3`
+- Scalingo : `curl -O https://cli-dl.scalingo.io/install && bash install`
+
 # Informations techniques
 ### Projets
 #### Github - beta.gouv.fr ([lien](https://github.com/betagouv/pass-culture-main))
@@ -14,7 +25,6 @@
 - c'est la plateforme d'hébergement des 2 applications front : webapp et pro
 - créer un nouveau compte Netlify via votre compte Github
 - demander à être ajouté à tous les projets (8 au total) par un membre de l'équipe
-- installer la CLI Netlify : `npm install -g netlify-cli@1.2.3`
 
 #### Scalingo ([lien](https://my.scalingo.com))
 - c'est la plateforme d'hébergement de l'API Pass Culture
