@@ -1,7 +1,7 @@
 ### Onboarding - pass-culture
 
 #### Organisation & outils
-##### Telegram ([lien]https://telegram.org/) : 
+##### Telegram ([lien](https://telegram.org/)) : 
 - c'est l'outil de communication privilégié pour l'ensemble de l'équipe
 - créer un compte via l'application mobile (nécessite un numéro de téléphone)
 - demander à être ajouté aux groupes suivants : PC, PC Random, PC DEV, PC Dej, PC UI ([liste complète](https://docs.google.com/document/d/1qtxuK_Hyy9A-WogsuFH1DCqmbhSaL4-3vtHudf2-jhA/edit#heading=h.tb7k8epix7em))
@@ -50,4 +50,3 @@
 ##### KeePassX ([lien](https://drive.google.com/drive/folders/1vHiv1syJmNVVTL314ldm0C-FODhTQUj-))
 - contient les credentials du projet (dont les comptes de test)
 - demander le mot de passe à un membre de l'équipe
-
