@@ -22,9 +22,7 @@
 - ajouter sa clé SSH (importer via Github). Attention, Scalingo prend id_rsa par défaut
 
 ## Librairies
-* Npmjs ([lien](https://www.npmjs.com/))
-
->
-- créer un compte sur Npmjs
+###Npmjs ([lien](https://www.npmjs.com/))
 - cette plateforme permet de livrer les nouvelles versions des libs partagés et créés pour le projet
   (la-sass-vy, with-login, with-query-router, react-loading-infinite-scroller, redux-react-modals, redux-saga-data...)
+- créer un compte sur Npmjs afin d'avoir accès à ces librairies en détail
