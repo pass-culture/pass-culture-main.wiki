@@ -1,22 +1,22 @@
 # Setup de votre poste
-## Installer les librairies suivantes : 
+### Installer les librairies suivantes : 
 - NVM (Node Version Manager) ([lien](https://github.com/creationix/nvm)): `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash`
 - Node : `nvm install 8.15.1`
 - Yarn ([lien](https://yarnpkg.com/lang/fr/docs/install/#mac-stable)) : `brew install yarn --without-node
 `
 - GPG [lien](https://gpgtools.org/) : outil de chiffrement
 
-## Installer les CLI suivantes : 
+### Installer les CLI suivantes : 
 - Netlify : `npm install -g netlify-cli@1.2.3`
 - Scalingo : `curl -O https://cli-dl.scalingo.io/install && bash install`
 
-## Installer l'ensemble des projets   
+### Installer l'ensemble des projets   
 1. `git clone git@github.com:betagouv/pass-culture-main.git pass-culture`  
 2. `cd pass-culture`  
 3. `pc install`  
 
-## Configurer son IDE (Intellij):
-### Importer les projets dans Intellij (3 projets différents)  
+### Configurer son IDE (Intellij):
+#### Importer les projets dans Intellij (3 projets différents)  
 1. Importer le projet pass-culture/api  
 2. Importer le projet pass-culture/webapp  
 3. Importer le projet pass-culture/pro
