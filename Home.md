@@ -16,7 +16,7 @@ Bienvenue sur le wiki du pass Culture !
 ## Scripts  
 
 
-[[Tous les scipts|home-script]]  
+[[Tous les scripts|home-script]]  
 [[PC|script-pc]]  
 [[La sandbox|sandbox]]  
 
