@@ -15,7 +15,7 @@
 2. `cd pass-culture`  
 3. `pc install`  
 
-### Configurer son IDE (Intellij):
+### Configurer son IDE (Intellij)
 #### Importer les projets dans Intellij (3 projets différents)  
 1. Importer le projet pass-culture/api  
 2. Importer le projet pass-culture/webapp  
@@ -34,6 +34,21 @@ Les actions suivantes sont requises afin de faire fonctionner l'API
 `7. pc test-backend`  
 - Pour le projet api, il faut modifier l'interpreter afin de pointer sur celui crée via virtualenv 
       -> File/projet stucture et modifier le chemin vers **api/venv/bin/pythonX.X**   
+
+### Variables d'environnement
+- dans votre configuration terminal et dans le fichier (.bashrc ou .zshrc), ajouter les variables d'environnement nécessaires au bon fonctionnement de l'API notamment (**demander les valeurs à un membre de l'équipe**)
+
+### Lancement des tests (API; webapp, pro)
+- point d'attention : l'API doit être lancée pour pouvoir lancer les tests :`pc start-backend`  
+- step by step:
+    - Back :
+        1. `pc start-backend`
+        2. `pc test-backend`
+    - Front :
+        1. `pc reset-all-db`
+        2. `pc sandbox -n industrial`
+        3. `yarn run test:unit`
+        4. `yarn run test:cafe`
 
 # Informations techniques
 ### Projets
