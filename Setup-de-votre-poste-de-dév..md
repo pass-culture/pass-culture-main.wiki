@@ -13,6 +13,7 @@
 ### Installer l'ensemble des projets   
 1. `git clone git@github.com:betagouv/pass-culture-main.git pass-culture`  
 2. `cd pass-culture`  
+3. `./pc symlink`
 3. `pc install`  
 
 ### Configurer son IDE (Intellij)
