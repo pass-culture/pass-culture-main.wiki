@@ -4,7 +4,7 @@
 - Node : `nvm install 8.15.1`
 - Yarn ([lien](https://yarnpkg.com/lang/fr/docs/install/#mac-stable)) : `brew install yarn --without-node
 `
-- GPG [lien](https://gpgtools.org/) : outil de chiffrement
+- GPG ([lien](https://gpgtools.org/)) : outil de chiffrement
 
 ### Installer les CLI suivantes : 
 - Netlify : `npm install -g netlify-cli@1.2.3`
