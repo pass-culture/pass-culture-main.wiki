@@ -33,7 +33,7 @@ Il faut y ajouter aussi `PC_GPG_PRIVATE` pour extraire `private.tar.gz.gpg`.
 ### Lancer les applications
 #### API
 - `pc start-backend`
-- Si tout c'est bien passé, vous devriez avoir comme dernière ligne `Debugger PIN: 143-496-094`
+- Si tout c'est bien passé, vous devriez avoir comme dernière ligne `Debugger PIN: XXX-XXX-XXX`
 - Tester `http://localhost/` et vous devriez voir un JSON avec `Header non autoris\u00e9`
 
 #### L'application web
