@@ -19,7 +19,10 @@
   - `curl -O https://cli-dl.scalingo.io/install && bash install`
 
 ### Créer les variables d'environnement
-- Dans le fichier .bashrc ou .zshrc selon votre terminal, ajouter les variables d'environnement nécessaires au bon fonctionnement de l'API, Mailjet, paiement, GPG... (**demander les valeurs à un membre de l'équipe**)
+
+Dans le fichier .bashrc ou .zshrc selon votre terminal, ajouter les variables d'environnement nécessaires au bon fonctionnement de l'API, Mailjet, paiement, GPG... (**demander les valeurs à un membre de l'équipe**).  
+Cette liste doit correspondre à [celle du docker-compose](https://github.com/betagouv/pass-culture-main/blob/master/docker-compose.yml).  
+Il faut y ajouter aussi `PC_GPG_PRIVATE` pour extraire `private.tar.gz.gpg`.
 
 ### Installer l'ensemble des projets
 1. `git clone git@github.com:betagouv/pass-culture-main.git pass-culture`
