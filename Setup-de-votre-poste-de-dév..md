@@ -7,7 +7,7 @@
 - [Yarn](https://yarnpkg.com/lang/fr/docs/install/)
   - `brew install yarn --without-node` (MacOs)
   - `sudo apt-get install --no-install-recommends yarn` (Linux)
-- [GPG](https://gpgtools.org/)): outil de chiffrement
+- [GPG](https://gpgtools.org/) : outil de chiffrement
 
 ### Installer les CLI suivantes : 
 - Netlify
