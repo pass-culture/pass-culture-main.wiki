@@ -1,9 +1,8 @@
-# Setup de votre poste
+## Setup de votre poste
 ### Installer les librairies suivantes : 
 - NVM (Node Version Manager) ([lien](https://github.com/creationix/nvm)): `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash`
 - Node : `nvm install 8.15.1`
-- Yarn ([lien](https://yarnpkg.com/lang/fr/docs/install/#mac-stable)) : `brew install yarn --without-node
-`
+- Yarn ([lien](https://yarnpkg.com/lang/fr/docs/install/#mac-stable)) : `brew install yarn --without-node`
 - GPG ([lien](https://gpgtools.org/)) : outil de chiffrement
 
 ### Installer les CLI suivantes : 
@@ -51,7 +50,7 @@ Les actions suivantes sont requises afin de faire fonctionner l'API
         3. `yarn run test:unit`
         4. `yarn run test:cafe`
 
-# Informations techniques
+## Informations techniques
 ### Projets
 #### Github - beta.gouv.fr ([lien](https://github.com/betagouv/pass-culture-main))
   - le projet est découpé en plusieurs submodules. Les principaux sont : api, webapp, pro
