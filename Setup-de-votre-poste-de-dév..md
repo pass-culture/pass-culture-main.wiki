@@ -1,8 +1,12 @@
 ## Setup de votre poste
 ### Installer les librairies suivantes : 
-- NVM (Node Version Manager) ([lien](https://github.com/creationix/nvm)): `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash`
-- Node : `nvm install 8.15.1`
-- Yarn ([lien](https://yarnpkg.com/lang/fr/docs/install/#mac-stable)) : `brew install yarn --without-node`
+- [NVM](https://github.com/creationix/nvm) (Node Version Manager)
+  - `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash`
+- Node
+  - `nvm install 8.15.1`
+- [Yarn](https://yarnpkg.com/lang/fr/docs/install/) :
+  - `brew install yarn --without-node`
+  - `sudo apt-get install --no-install-recommends yarn`
 - GPG ([lien](https://gpgtools.org/)) : outil de chiffrement
 
 ### Installer les CLI suivantes : 
