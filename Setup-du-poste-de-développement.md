@@ -67,47 +67,47 @@ Les actions suivantes sont requises afin de faire fonctionner l'API
 - Pour le projet api, il faut modifier l'interpreter afin de pointer sur celui crée via virtualenv
       -> File/projet stucture et modifier le chemin vers **api/venv/bin/pythonX.X**
 
-### Lancement des tests (API; webapp, pro)
-- point d'attention : l'API doit être lancée pour pouvoir lancer les tests :`pc start-backend`
-- step by step:
-    - Back :
-        1. `pc start-backend`
-        2. `pc test-backend`
-    - Front :
-        1. `pc reset-all-db`
-        2. `pc sandbox -n industrial`
-        3. `yarn run test:unit`
-        4. `yarn run test:cafe`
+### Lancement des tests (API, webapp, pro)
+- Point d'attention : l'API et le pro doivent être lancés pour pouvoir lancer les tests
+- Step by step
+  - Back
+    1. `pc start-backend`
+    2. `pc test-backend`
+  - Front
+    1. `pc reset-all-db`
+    2. `pc sandbox -n industrial`
+    3. `yarn test:unit`
+    4. `yarn test:cafe`
 
 ## Informations techniques
 ### Projets
-#### Github - beta.gouv.fr ([lien](https://github.com/betagouv/pass-culture-main))
-  - le projet est découpé en plusieurs submodules. Les principaux sont : api, webapp, pro
-  - demander à être ajouté à la team Pass Culture dans l'organisation beta.gouv.fr
-  - activer l'authentification double facteur
+#### [Github - beta.gouv.fr](https://github.com/betagouv/pass-culture-main)
+- Le projet est découpé en plusieurs submodules. Les principaux sont : api, webapp, pro
+- Demander à être ajouté à la team Pass Culture dans l'organisation beta.gouv.fr
+- Activer l'authentification double facteur
 
-### Intégration continue / plateformes d'hébergement
-#### Circle CI ([lien](https://circleci.com/gh/betagouv))
-  - c'est la plateforme faisant office d'UDD (usine de développement) de l'ensemble des projets
-  - créer un nouveau compte CircleCI via votre compte Github (les jobs seront synchronisés automatiquement)
+### Intégration continue / plateforme d'hébergement
+#### [Circle CI](https://circleci.com/gh/betagouv)
+- C'est la plateforme faisant office d'UDD (usine de développement) de l'ensemble des projets
+- Créer un nouveau compte CircleCI via votre compte Github (les jobs seront synchronisés automatiquement)
 
-#### Netlify ([lien](https://app.netlify.com/))
-- c'est la plateforme d'hébergement des 2 applications front : webapp et pro
-- créer un nouveau compte Netlify via votre compte Github
-- demander à être ajouté à tous les projets (8 au total) par un membre de l'équipe
+#### [Netlify](https://app.netlify.com/)
+- C'est la plateforme d'hébergement des 2 applications front : webapp et pro
+- Créer un nouveau compte Netlify via votre compte Github
+- Demander à être ajouté à tous les projets (8 au total) par un membre de l'équipe
 
-#### Scalingo ([lien](https://my.scalingo.com))
-- c'est la plateforme d'hébergement de l'API Pass Culture
-- demander à être ajouté à l'ensemble des projets hébergés (dev=testing, staging, integration, demo, prod)
-- activer l'authentification double facteur
-- ajouter sa clé SSH (importer via Github). Attention, Scalingo prend id_rsa par défaut
-  - ajouter votre clé ssh afin de pouvoir effectuer les opérations sur scalingo depuis votre terminal :
-  `scalingo keys-add [KEY_NAME] [PUBLIC_KEY]`
-  - Si vous souhaitez créer une nouvelle clé :
-  `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+#### [Scalingo](https://my.scalingo.com)
+- C'est la plateforme d'hébergement de l'API Pass Culture
+- Demander à être ajouté à l'ensemble des projets hébergés (dev=testing, staging, integration, demo, prod)
+- Activer l'authentification double facteur
+- Ajouter sa clé SSH (importer via Github). Attention, Scalingo prend id_rsa par défaut
+  - Ajouter votre clé ssh afin de pouvoir effectuer les opérations sur scalingo depuis votre terminal
+    - `scalingo keys-add [KEY_NAME] [PUBLIC_KEY]`
+  - Si vous souhaitez créer une nouvelle clé
+    - `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
 ### Librairies
-#### Npmjs ([lien](https://www.npmjs.com/))
-- cette plateforme permet de livrer les nouvelles versions des libs partagés et créés pour le projet
+#### [Npmjs](https://www.npmjs.com/)
+- Cette plateforme permet de livrer les nouvelles versions des libs partagées et créés pour le projet
   (la-sass-vy, with-login, with-query-router, react-loading-infinite-scroller, redux-react-modals, redux-saga-data...)
-- créer un compte sur Npmjs afin d'avoir accès à ces librairies en détail
+- Créer un compte sur Npmjs afin d'avoir accès à ces librairies en détail
