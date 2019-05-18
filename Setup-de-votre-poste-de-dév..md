@@ -37,13 +37,13 @@ Les actions suivantes sont requises afin de faire fonctionner l'API
 - installer Python 3.6 (via marketplace)
 - monter un virtualenv ([lien](https://python-guide-pt-br.readthedocs.io/fr/latest/dev/virtualenvs.html)) afin d'avoir un environnement isolé et contextualisé pour les besoins de l'API
 - exécuter les commandes suivantes :
-`1. pip install virtualenv`
-`2. cd pass-culture-main/api`
-`3. virtualenv venv -p python3`
-`4. source venv/bin/activate`
-`5. pip install -r requirements.txt`
-`6. pc start-backend`
-`7. pc test-backend`
+1. `pip install virtualenv`
+2. `cd pass-culture-main/api`
+3. `virtualenv venv -p python3`
+4. `source venv/bin/activate`
+5. `pip install -r requirements.txt`
+6. `pc start-backend`
+7. `pc test-backend`
 - Pour le projet api, il faut modifier l'interpreter afin de pointer sur celui crée via virtualenv
       -> File/projet stucture et modifier le chemin vers **api/venv/bin/pythonX.X**
 
