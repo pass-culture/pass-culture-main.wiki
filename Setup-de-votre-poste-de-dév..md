@@ -5,7 +5,7 @@
 - [Node](https://nodejs.org/en/download/)
   - `nvm install 8.15.1`
 - [Yarn](https://yarnpkg.com/lang/fr/docs/install/)
-  - `brew install yarn --without-node` (MacOs)
+  - `brew install yarn --without-node` (MacOS)
   - `sudo apt-get install --no-install-recommends yarn` (Linux)
 - [GPG](https://gpgtools.org/) : outil de chiffrement
 
