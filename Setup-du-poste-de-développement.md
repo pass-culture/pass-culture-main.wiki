@@ -82,15 +82,19 @@ Les actions suivantes sont requises afin de faire fonctionner l'API
 ## Informations techniques
 ### Projets
 #### [Github - beta.gouv.fr](https://github.com/betagouv/pass-culture-main)
-- Le projet est découpé en plusieurs submodules. Les principaux sont : api, webapp, pro
-- Demander à être ajouté à la team Pass Culture dans l'organisation beta.gouv.fr
+- Le projet est découpé en plusieurs sous modules
+  - api
+  - pro
+  - webapp
+- Demander à être ajouté à l'équipe Pass Culture dans l'organisation beta.gouv.fr
 - Activer l'authentification double facteur
 
-### Intégration continue / plateforme d'hébergement
+### Intégration continue
 #### [Circle CI](https://circleci.com/gh/betagouv)
 - C'est la plateforme faisant office d'UDD (usine de développement) de l'ensemble des projets
 - Créer un nouveau compte CircleCI via votre compte Github (les jobs seront synchronisés automatiquement)
 
+### Plateformes d'hébergement
 #### [Netlify](https://app.netlify.com/)
 - C'est la plateforme d'hébergement des 2 applications front : webapp et pro
 - Créer un nouveau compte Netlify via votre compte Github
@@ -106,8 +110,8 @@ Les actions suivantes sont requises afin de faire fonctionner l'API
   - Si vous souhaitez créer une nouvelle clé
     - `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
-### Librairies
+### Bibliothèques
 #### [Npmjs](https://www.npmjs.com/)
-- Cette plateforme permet de livrer les nouvelles versions des libs partagées et créés pour le projet
+- Cette plateforme permet de livrer les nouvelles versions des bibliothèques partagées et créés pour le projet
   (la-sass-vy, with-login, with-query-router, react-loading-infinite-scroller, redux-react-modals, redux-saga-data...)
 - Créer un compte sur Npmjs afin d'avoir accès à ces librairies en détail
