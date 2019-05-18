@@ -1,51 +1,54 @@
 ## Setup de votre poste
-### Installer les librairies suivantes : 
+### Installer les librairies
 - [NVM](https://github.com/creationix/nvm) (Node Version Manager)
   - `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash`
 - [Node](https://nodejs.org/en/download/)
   - `nvm install 8.15.1`
+  - `nvm use 8.15.1`
 - [Yarn](https://yarnpkg.com/lang/fr/docs/install/)
   - `brew install yarn --without-node` (MacOS)
   - `sudo apt install --no-install-recommends yarn` (Linux)
-- [GPG](https://gpgtools.org/) : outil de chiffrement
+- GPG (outil de (dé)chiffrement)
+  - [GPG Suite](https://gpgtools.org/) (MacOS)
+  - `sudo apt install gpg` (Linux)
 
-### Installer les CLI suivantes : 
+### Installer les CLI
 - Netlify
   - `npm install -g netlify-cli@1.2.3`
 - Scalingo
   - `curl -O https://cli-dl.scalingo.io/install && bash install`
 
-### Installer l'ensemble des projets   
-1. `git clone git@github.com:betagouv/pass-culture-main.git pass-culture`  
-2. `cd pass-culture`  
+### Créer les variables d'environnement
+- Dans le fichier .bashrc ou .zshrc selon votre terminal, ajouter les variables d'environnement nécessaires au bon fonctionnement de l'API, Mailjet, paiement, GPG... (**demander les valeurs à un membre de l'équipe**)
+
+### Installer l'ensemble des projets
+1. `git clone git@github.com:betagouv/pass-culture-main.git pass-culture`
+2. `cd pass-culture`
 3. `./pc symlink`
-3. `pc install`  
+3. `pc install`
 
 ### Configurer son IDE (Intellij)
-#### Importer les projets dans Intellij (3 projets différents)  
-1. Importer le projet pass-culture/api  
-2. Importer le projet pass-culture/webapp  
+#### Importer les projets dans Intellij (3 projets différents)
+1. Importer le projet pass-culture/api
+2. Importer le projet pass-culture/webapp
 3. Importer le projet pass-culture/pro
 
 Les actions suivantes sont requises afin de faire fonctionner l'API
 - installer Python 3.6 (via marketplace)
 - monter un virtualenv ([lien](https://python-guide-pt-br.readthedocs.io/fr/latest/dev/virtualenvs.html)) afin d'avoir un environnement isolé et contextualisé pour les besoins de l'API
-- exécuter les commandes suivantes :  
-`1. pip install virtualenv`  
-`2. cd pass-culture-main/api`  
-`3. virtualenv venv -p python3`  
-`4. source venv/bin/activate`  
-`5. pip install -r requirements.txt`  
-`6. pc start-backend`  
-`7. pc test-backend`  
-- Pour le projet api, il faut modifier l'interpreter afin de pointer sur celui crée via virtualenv 
-      -> File/projet stucture et modifier le chemin vers **api/venv/bin/pythonX.X**   
-
-### Variables d'environnement
-- dans votre configuration terminal et dans le fichier (.bashrc ou .zshrc), ajouter les variables d'environnement nécessaires au bon fonctionnement de l'API notamment (**demander les valeurs à un membre de l'équipe**)
+- exécuter les commandes suivantes :
+`1. pip install virtualenv`
+`2. cd pass-culture-main/api`
+`3. virtualenv venv -p python3`
+`4. source venv/bin/activate`
+`5. pip install -r requirements.txt`
+`6. pc start-backend`
+`7. pc test-backend`
+- Pour le projet api, il faut modifier l'interpreter afin de pointer sur celui crée via virtualenv
+      -> File/projet stucture et modifier le chemin vers **api/venv/bin/pythonX.X**
 
 ### Lancement des tests (API; webapp, pro)
-- point d'attention : l'API doit être lancée pour pouvoir lancer les tests :`pc start-backend`  
+- point d'attention : l'API doit être lancée pour pouvoir lancer les tests :`pc start-backend`
 - step by step:
     - Back :
         1. `pc start-backend`
