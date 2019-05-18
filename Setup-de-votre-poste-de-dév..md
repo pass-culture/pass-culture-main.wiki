@@ -30,6 +30,23 @@ Il faut y ajouter aussi `PC_GPG_PRIVATE` pour extraire `private.tar.gz.gpg`.
 3. `./pc symlink`
 3. `pc install`
 
+### Lancer les applications
+#### API
+- `pc start-backend`
+- Si tout c'est bien passé, vous devriez avoir comme dernière ligne `Debugger PIN: 143-496-094`
+- Tester `http://localhost/` et vous devriez voir un JSON avec `Header non autoris\u00e9`
+
+#### L'application web
+- `pc sandbox -n industrial` (pour peupler la BDD)
+- `pc start-webapp`
+- `http://localhost:3000/` devrait être lancé et fonctionnel
+- Connectez-vous avec `pctest.jeune93.has-booked-some@btmx.fr` et `pctest0.Jeune93.has-booked-some`
+
+#### Le portail pro
+- `pc start-pro`
+- `http://localhost:3001/` devrait être lancé et fonctionnel
+- Connectez-vous avec `pctest.admin93.0@btmx.fr` et `pctest0.Admin93.0`
+
 ### Configurer son IDE (Intellij)
 #### Importer les projets dans Intellij (3 projets différents)
 1. Importer le projet pass-culture/api
