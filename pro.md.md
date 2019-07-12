@@ -1,6 +1,6 @@
 # REACT
 
-## Ajouter les propTypes s'ils sont maquants
+## Ajouter les propTypes s'ils sont manquants
 - object vs ?
 
 ## Container 
