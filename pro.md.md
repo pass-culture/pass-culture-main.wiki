@@ -1,4 +1,7 @@
-# ARCHI
+# REACT
+
+## Ajouter les propTypes s'ils sont maquants
+- object vs ?
 
 ## Container 
 connecté au store
@@ -28,9 +31,37 @@ export const mapDispatchToProps = dispatch => ({
   onClick={() => this.props.selectOnlyDigitalVenues(!isDigital)}
   defaultChecked={isDigital}
 />
-``
- 
+```
 
+# JAVASCRIPT 
+
+## Privilégier ES6
+## préférer arrow function à la syntaxe avec function
+```js
+const  buildPathToReservationFile = ({ isFilterByDigitalVenue, selectedVenue}) => {}
+```
+# Utiliser la destructuration
+
+```js
+const { bookingSummary = {} } = state;
+```
+
+# sous répertoires
+tu peux créer un sous dossier FilterByVenue et y mettre ces deux fichiers (bonnes pratiques)
+
+## Sortir en fonction privée de la classe
+
+ex
+```js
+<button
+  className="close pl12"
+  onClick={() => dispatch(closeNotification())}>
+</button>
+```
+
+
+
+ 
 # TEST
 
 - renommer le répertoire tests en __specs__
@@ -47,35 +78,13 @@ describe('should display a notification', () => {
 
 ## Saut de ligne entre les describe et les it quand il y en a plusieurs
 
-## Privilégier ES6
-# préférer arrow function à la syntaxe avec function
-```js
-const  buildPathToReservationFile = ({ isFilterByDigitalVenue, selectedVenue}) => {}
-```
-- destructuration
-
-```js
-const { bookingSummary = {} } = state;
-```
-
-# sous répertoires
-tu peux créer un sous dossier FilterByVenue et y mettre ces deux fichiers (bonnes pratiques)
 
 
 
 
-## Sortir en fonction privée de la classe
-
-ex
-```js
-<button
-  className="close pl12"
-  onClick={() => dispatch(closeNotification())}>
-</button>
-```
 
 
-- Ajouter les propTypes
+
 
 - Utiliser la syntaxe ES6
 
