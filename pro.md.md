@@ -2,7 +2,8 @@
 
 ## Container 
 connecté au store
-Mets le dispatch dans le container plutôt via mapDispatchToProps puis appeler ces fonctions via les props
+Il contient :
+le dispatch t via mapDispatchToProps puis appeler ces fonctions via les props
 Ex : BETAGOUV/pass-culture-main/pro/src/components/pages/Bookings/FilterByVenue/FilterByVenueContainer.js
 
 ```js
@@ -31,18 +32,18 @@ export const mapDispatchToProps = dispatch => ({
  
 
 # TEST
+
+- renommer le répertoire tests en __specs__
+
 ## Où mettre le shallow -> when si actions
 
 
 
 
-Remplacer les guillements par des simple quotes
-
 ```js
 describe('should display a notification', () => {
   it("should display a notification when current user has no offers and has digital venues", () => {})})
 ```
-
 
 ## Saut de ligne entre les describe et les it quand il y en a plusieurs
 
@@ -73,7 +74,6 @@ ex
 </button>
 ```
 
-- renommer le répertoire tests en __specs__
 
 - Ajouter les propTypes
 
@@ -112,7 +112,6 @@ const {offerer: {id: offererId}} = ownProps
 
 - Saut de ligne entre les describe
 
-
 Globalement, déclarez les props avant et affecter les valeurs dans un beforeEach
 Exemple:
 ```
@@ -143,6 +142,11 @@ it( ...., () => {
 ```
 
 Cela permet d'avoir un code plus concis et factorisé
+
+
+# DIVERS
+
+- Remplacer les guillements par des simple quotes
 
 
 
