@@ -40,12 +40,12 @@ Il faut y ajouter aussi `PC_GPG_PRIVATE` pour extraire `private.tar.gz.gpg`.
 - `pc sandbox -n industrial` (pour peupler la BDD)
 - `pc start-webapp`
 - `http://localhost:3000/` devrait être lancé et fonctionnel
-- Connectez-vous avec `pctest.jeune93.has-booked-some@btmx.fr` et `pctest0.Jeune93.has-booked-some`
+- Connectez-vous avec `pctest.jeune93.has-booked-some@btmx.fr` et `user@AZERTY123`
 
 #### Le portail pro
 - `pc start-pro`
 - `http://localhost:3001/` devrait être lancé et fonctionnel
-- Connectez-vous avec `pctest.admin93.0@btmx.fr` et `pctest0.Admin93.0`
+- Connectez-vous avec `pctest.admin93.0@btmx.fr` et `user@AZERTY123`
 
 ### Configurer son IDE (Intellij)
 #### Importer les projets dans Intellij (3 projets différents)
