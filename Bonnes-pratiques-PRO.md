@@ -1,7 +1,7 @@
 # REACT
 
 ## Ajouter les propTypes s'ils sont manquants
-- object vs ?
+- object vs shape
 
 ## Container 
 connecté au store
