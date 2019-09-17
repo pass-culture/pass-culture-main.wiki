@@ -1,7 +1,7 @@
 Bienvenue sur le wiki du pass Culture !
 
 ## NEW !
-[[Principes d'architures pour les applications front|Principes-d'architecture-Front]]  
+[[Principes d'architectures pour les applications front|Principes-d'architecture-Front]]  
 
 ## Lien vers les readme du pass  
 
