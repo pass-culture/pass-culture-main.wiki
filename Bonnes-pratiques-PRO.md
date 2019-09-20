@@ -1,5 +1,7 @@
 # REACT
 
+Voir l'article https://github.com/betagouv/pass-culture-main/wiki/Principes-d'architecture-Front
+
 ## Ajouter les propTypes s'ils sont manquants
 - object vs shape
 
