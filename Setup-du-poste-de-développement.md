@@ -27,8 +27,9 @@ Il faut y ajouter aussi `PC_GPG_PRIVATE` pour extraire `private.tar.gz.gpg`.
 ### Installer l'ensemble des projets
 1. `git clone git@github.com:betagouv/pass-culture-main.git pass-culture`
 2. `cd pass-culture`
-3. `./pc symlink`
-3. `pc install`
+3. `git submodule update --init --recursive`
+4. `./pc symlink`
+5. `pc install`
 
 ### Lancer les applications
 #### API
