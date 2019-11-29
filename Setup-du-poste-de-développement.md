@@ -87,7 +87,7 @@ Les actions suivantes sont requises afin de faire fonctionner l'API
   - api
   - pro
   - webapp
-- Demander à être ajouté à l'équipe Pass Culture dans l'organisation beta.gouv.fr
+- Demander à être ajouté à l'équipe pass Culture dans l'organisation beta.gouv.fr
 - Activer l'authentification double facteur
 
 ### Intégration continue
@@ -102,7 +102,7 @@ Les actions suivantes sont requises afin de faire fonctionner l'API
 - Demander à être ajouté à tous les projets (8 au total) par un membre de l'équipe
 
 #### [Scalingo](https://my.scalingo.com)
-- C'est la plateforme d'hébergement de l'API Pass Culture
+- C'est la plateforme d'hébergement de l'API pass Culture
 - Demander à être ajouté à l'ensemble des projets hébergés (dev=testing, staging, integration, demo, prod)
 - Activer l'authentification double facteur
 - Ajouter sa clé SSH (importer via Github). Attention, Scalingo prend id_rsa par défaut
