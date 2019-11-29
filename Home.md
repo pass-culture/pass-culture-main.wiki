@@ -36,8 +36,5 @@ Bienvenue sur le wiki du pass Culture !
 [[Commentaires|comments]]   
 [[Jira|jira]]   
 
-## Setup
-[[Setup du poste de développement|Setup du poste de développement]]
-
 ## Onboarding
 [[Guide nouvel arrivant|Onboarding]]
