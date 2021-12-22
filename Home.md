@@ -3,16 +3,6 @@ Bienvenue sur le wiki du pass Culture !
 ## NEW !
 [[Principes d'architectures pour les applications front|Principes-d'architecture-Front]]  
 
-## Lien vers les readme du pass  
-
-[Tous les setup](home-pc)  
-[pass Culture main](https://github.com/betagouv/pass-culture-main)  
-[pass Culture pro](https://github.com/betagouv/pass-culture-pro)  
-[pass Culture browser](https://github.com/betagouv/pass-culture-browser)  
-[pass Culture homepage](https://github.com/betagouv/pass-culture-homepage)  
-[pass Culture shared](https://github.com/betagouv/pass-culture-shared)  
-[pass Culture doc](https://github.com/betagouv/pass-culture-doc)  
-[pass Culture api](https://github.com/betagouv/pass-culture-api)  
 
 ## Scripts  
 
